@@ -1,0 +1,6 @@
+[
+    {
+        "caption": "SCH: Toggle Scope Highlight",
+        "command": "toggle_scope_highlight"
+    }
+]

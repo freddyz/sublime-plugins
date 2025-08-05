@@ -1,0 +1,10 @@
+{
+	"variables": {},
+	"globals": {},
+	"rules": [
+		{
+			"scope": "region.blackish",
+			"background": "#444444"
+		}
+	]
+}

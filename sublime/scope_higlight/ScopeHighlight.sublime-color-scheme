@@ -1,0 +1,25 @@
+{
+  "extends": "Mariana.sublime-color-scheme",
+  "rules": [
+    {
+      "scope": "scope.highlight.0",
+      "background": "#00000040"
+    },
+    {
+      "scope": "scope.highlight.1", 
+      "background": "#00000030"
+    },
+    {
+      "scope": "scope.highlight.2",
+      "background": "#00000020"
+    },
+    {
+      "scope": "scope.highlight.3",
+      "background": "#00000015"
+    },
+    {
+      "scope": "scope.highlight.4",
+      "background": "#0000000A"
+    }
+  ]
+}
